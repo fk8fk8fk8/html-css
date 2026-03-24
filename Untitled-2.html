@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>CV</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #e5e5e5;
+        }
+
+        .cv {
+            width: 900px;
+            margin: 30px auto;
+            display: flex;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        /* ЛІВА ЧАСТИНА */
+        .left {
+            width: 30%;
+            background: #2c2c2c;
+            color: white;
+            padding: 20px;
+        }
+
+        .photo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .photo img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+        }
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h3 {
+            border-bottom: 1px solid #777;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .section p, .section li {
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        ul {
+            padding-left: 15px;
+        }
+
+        /* ПРАВА ЧАСТИНА */
+        .right {
+            width: 70%;
+            padding: 30px;
+            background: #f7f7f7;
+        }
+
+        .header {
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 2px;
+            color: #333;
+        }
+
+        .header p {
+            margin: 5px 0;
+            color: #777;
+        }
+
+        .right .section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+            font-size: 18px;
+            color: #444;
+        }
+
+        .job {
+            margin-top: 15px;
+        }
+
+        .job h4 {
+            margin: 0;
+            color: #222;
+        }
+
+        .job span {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .job ul {
+            margin-top: 5px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="cv">
+
+    <!-- ЛІВА -->
+    <div class="left">
+
+        <div class="photo">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        </div>
+
+        <div class="section">
+            <h3>CONTACT</h3>
+            <p>📞 +380000000000</p>
+            <p>✉ zenkobenko@example.com</p>
+            <p>📍 Lviv, Ukraine</p>
+        </div>
+
+        <div class="section">
+            <h3>EDUCATION</h3>
+            <p><strong>Філологія</strong><br>Університет<br>2023–2027</p>
+        </div>
+
+        <div class="section">
+            <h3>SKILLS</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C</li>
+                <li>JavaScript</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- ПРАВА -->
+    <div class="right">
+
+        <div class="header">
+            <h1>Зеник Беникович</h1>
+            <p>Student / Beginner Developer</p>
+        </div>
+
+        <div class="section">
+            <h2>PROFILE</h2>
+            <p>
+                Студент, який цікавиться програмуванням та веб-розробкою.
+                Вивчаю HTML, CSS, C та основи JavaScript.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>WORK EXPERIENCE</h2>
+
+            <div class="job">
+                <h4>Навчальні проекти</h4>
+                <span>2024 – зараз</span>
+                <ul>
+                    <li>Створення HTML сторінок</li>
+                    <li>Робота з CSS стилями</li>
+                    <li>Базова логіка на C</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
